@@ -255,13 +255,33 @@ class ChatviewView extends GetView<ChatviewController> {
                               ),
                             ),
                           ),
-                          child: Text(
-                            data['text'] ?? '',
-                            style: const TextStyle(
-                              color: AppColors.white,
-                              fontSize: 15,
-                            ),
-                          ),
+                         child: Column(
+  crossAxisAlignment: CrossAxisAlignment.end,
+  mainAxisSize: MainAxisSize.min,
+  children: [
+    Text(
+      data['text'] ?? '',
+      style: const TextStyle(
+        color: AppColors.white,
+        fontSize: 15,
+      ),
+    ),
+
+    if (isMe)
+      Padding(
+        padding: const EdgeInsets.only(top: 4),
+        child: Icon(
+          (data['isRead'] ?? false)
+              ? Icons.done_all
+              : Icons.done,
+          size: 16,
+          color: (data['isRead'] ?? false)
+              ? Colors.blue
+              : Colors.white70,
+        ),
+      ),
+  ],
+),
                         ),
                       );
                     },
