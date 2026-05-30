@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "741576898587",
+    "project_id": "realtime-chat-app-bc78e",
+    "storage_bucket": "realtime-chat-app-bc78e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741576898587:android:c00beef0e6bcd11b3ca0be",
+        "android_client_info": {
+          "package_name": "com.neetu.realtime_chat_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "741576898587-ti9dp1ks8tuaj5k7avg21btbk5hjsta0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.neetu.realtime_chat_app",
+            "certificate_hash": "7731c4f5cfb604f6c5ea09b85d64cb27c80a4792"
+          }
+        },
+        {
+          "client_id": "741576898587-sa7ktkbqruosc1i4fm3hkge4o75c93k7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXvfPcIRRMAzr8vDsGakX5zk-Lj-4PNJk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "741576898587-sa7ktkbqruosc1i4fm3hkge4o75c93k7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "741576898587-63geshphinftl7qa2c21t4c4dn22subo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.neetu.realtimeChatApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
